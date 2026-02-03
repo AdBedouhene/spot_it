@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Learning Game</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- TOP BAR -->
+  <div id="top-bar">
+    <button id="restartBtn">Recommencer</button>
+    <button id="orderBtn"></button>
+    <button id="contentBtn"></button>
+
+    <button id="minusBtn" class="num-only">−</button>
+    <button id="plusBtn" class="num-only">+</button>
+    <button id="editMaxBtn" class="num-only">Éditer max</button>
+  </div>
+
+  <!-- MAIN -->
+  <div id="main">
+    <div id="grid"></div>
+    <div id="big">
+      <canvas id="bigCanvas" width="500" height="520"></canvas>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <div id="nav">
+    <button id="prevBtn">⬅</button>
+    <button id="nextBtn">➡</button>
+    <button id="finishBtn" style="display:none;">✓</button>
+  </div>
+
+
+  <!-- PROGRESS -->
+  <div id="progress">
+    <div id="progressText">0 / 0</div>
+    <div id="progressBar">
+      <div id="progressFill"></div>
+    </div>
+  </div>
+
+  <!-- COMPLETION POPUP -->
+  <div id="completionPopup">
+    <div id="completionMessage">Bravo, tu as réussi !!</div>
+    <div id="completionButtons"></div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
